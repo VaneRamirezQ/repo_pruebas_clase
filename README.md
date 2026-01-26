@@ -2,9 +2,9 @@
 
 repositorio para la última clase de la diplo
 
-## Subtítulo de prueba
+## Módulo 6 Clase 2
 
-texto cuerpo del readme
+modificando el readme desde github a R
 
 *texto en cursiva*
 
